@@ -1,0 +1,178 @@
+{
+  "id": "pichwai",
+  "name": "Pichwai",
+  "line": "A lotus pond in the Nathdwara painting style that opens at dawn under the guest's thumb.",
+  "story": "Pichwai are the large painted cloths hung behind the image of Shrinathji in the haveli temple at Nathdwara, near Udaipur; the word means 'that which hangs behind'. The hangings change with the season, and in summer the painters fill the cloth with a lotus pond, with cows, kadamba trees and peacocks along its banks, set out in flat, ordered rows and picked out in gold. This collection draws on that garden and leaves out the shrine: it shows no deity figures, and a couple can add sacred motifs of their own.",
+  "palette": {
+    "ink": "#1C2340",
+    "paper": "#EFE1C5",
+    "accent": "#C94F6D",
+    "accent2": "#3C723E",
+    "gold": "#C49A3C",
+    "night": "#10213F"
+  },
+  "fonts": {
+    "script": "Corinthia",
+    "serif": "Cormorant Garamond",
+    "deva": "Tiro Devanagari Hindi",
+    "display": "Italiana"
+  },
+  "moods": {
+    "haldi": {
+      "accent": "#B06A10",
+      "paper": "#F6E7B8"
+    },
+    "mehendi": {
+      "accent": "#4F7F3A",
+      "paper": "#ECEBD2"
+    },
+    "sangeet": {
+      "accent": "#E8677D",
+      "paper": "#10213F"
+    },
+    "wedding": {
+      "accent": "#B8322F",
+      "paper": "#F1E0C2"
+    },
+    "reception": {
+      "accent": "#C2607B",
+      "paper": "#F6E9E1"
+    }
+  },
+  "opening": {
+    "type": "lotus",
+    "notes": "The guest presses and holds the closed bud at the centre (0.500, 0.480 of the frame). opening-open is a pixel-registered edit of opening-closed (0 px shift measured in nine tiles), so code crossfades the two frames through a circular mask that grows from the lotus centre, over about 1.8 s, eased out. The greeting sits in the top band between the two kadamba trees, the hint in the plain water band at the bottom. Text colour flips at the reveal: cream or gold on the night frame, ink on the dawn frame. Full details in picks.json and bible.md.",
+    "aspect": "1024 / 1536",
+    "edge": {
+      "top": "#0c2046",
+      "bottom": "#0b2346"
+    },
+    "origin": [
+      0.5,
+      0.48
+    ]
+  },
+  "art": {
+    "closed": "closed.webp",
+    "open": "open.webp",
+    "hero": "hero.webp",
+    "heroZone": {
+      "top": 0.03,
+      "bottom": 0.37,
+      "left": 0.06,
+      "right": 0.94
+    },
+    "paper": "paper.webp",
+    "frame": "frame.webp",
+    "divider": "divider.webp",
+    "corner": "corner.webp",
+    "motif": "motif.webp",
+    "frameZone": {
+      "top": 0.113,
+      "bottom": 0.696,
+      "left": 0.264,
+      "right": 0.737
+    },
+    "heroCouple": {
+      "top": 0.75,
+      "bottom": 0.93,
+      "left": 0.37,
+      "right": 0.61
+    },
+    "fn": {
+      "haldi": "fn-haldi.webp",
+      "mehendi": "fn-mehendi.webp",
+      "sangeet": "fn-sangeet.webp",
+      "wedding": "fn-wedding.webp",
+      "reception": "fn-reception.webp"
+    },
+    "venue": "venue.webp",
+    "dress": "dress.webp",
+    "scenes": {
+      "invite": {
+        "file": "scene-invite.webp",
+        "corners": [
+          [
+            0.2194,
+            0.1982
+          ],
+          [
+            0.5352,
+            0.2002
+          ],
+          [
+            0.5365,
+            0.8193
+          ],
+          [
+            0.2188,
+            0.8193
+          ]
+        ]
+      },
+      "welcome": {
+        "file": "scene-welcome.webp",
+        "corners": [
+          [
+            0.2803,
+            0.1543
+          ],
+          [
+            0.7275,
+            0.1543
+          ],
+          [
+            0.7344,
+            0.6387
+          ],
+          [
+            0.2764,
+            0.6387
+          ]
+        ]
+      },
+      "table": {
+        "file": "scene-table.webp",
+        "corners": [
+          [
+            0.2858,
+            0.1904
+          ],
+          [
+            0.4525,
+            0.1895
+          ],
+          [
+            0.4499,
+            0.6494
+          ],
+          [
+            0.2786,
+            0.6494
+          ]
+        ]
+      },
+      "favour": {
+        "file": "scene-favour.webp",
+        "corners": [
+          [
+            0.4668,
+            0.418
+          ],
+          [
+            0.6777,
+            0.4375
+          ],
+          [
+            0.6514,
+            0.7695
+          ],
+          [
+            0.4365,
+            0.7393
+          ]
+        ]
+      }
+    }
+  }
+}
